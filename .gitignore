@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+.venv/
+venv/
+runs/
+predictions/
+*.pth
+*.pt
+*.npz
+data/
+.DS_Store
+.private/

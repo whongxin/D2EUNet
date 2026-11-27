@@ -1,0 +1,7 @@
+torch>=2.0
+numpy>=1.24
+opencv-python>=4.8
+albumentations>=2.0
+scipy>=1.10
+Pillow>=9.0
+medpy>=0.4
